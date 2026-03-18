@@ -1,0 +1,446 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0a1928;
+  color: #fff;
+  line-height: 1.5;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: #0f1e30;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #2a3a4e;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #e6b17e;
+}
+
+.logo i {
+  font-size: 2rem;
+}
+
+nav a {
+  color: #bdd3f0;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #e6b17e;
+}
+
+.whatsapp-header {
+  background: #25D366;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 40px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.whatsapp-header:hover {
+  background: #20b859;
+}
+
+/* Avertissement */
+.warning {
+  background: #8B0000;
+  color: #ffcccc;
+  text-align: center;
+  padding: 0.8rem;
+  font-weight: 600;
+  border-bottom: 2px solid #ff4444;
+}
+
+.warning i {
+  margin: 0 10px;
+  color: #ffaa00;
+}
+
+/* Carrousel */
+.carousel {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  width: 600%;
+  height: 100%;
+  animation: slide 30s infinite ease-in-out;
+}
+
+.carousel-slide {
+  width: 16.666%;
+  height: 100%;
+  position: relative;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(10,25,40,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slide-text {
+  text-align: center;
+  background: rgba(10,25,40,0.8);
+  padding: 2rem;
+  border-radius: 20px;
+  border: 2px solid #e6b17e;
+  max-width: 600px;
+  backdrop-filter: blur(5px);
+}
+
+.slide-text h2 {
+  font-size: 2.5rem;
+  color: #e6b17e;
+  margin-bottom: 1rem;
+}
+
+.slide-text p {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.slide-price {
+  font-size: 2rem;
+  color: #e6b17e;
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+.carousel-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.5);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dot.active {
+  background: #e6b17e;
+  transform: scale(1.2);
+}
+
+@keyframes slide {
+  0%, 15% { transform: translateX(0); }
+  16.66%, 31.66% { transform: translateX(-16.666%); }
+  33.33%, 48.33% { transform: translateX(-33.333%); }
+  50%, 65% { transform: translateX(-50%); }
+  66.66%, 81.66% { transform: translateX(-66.666%); }
+  83.33%, 98.33% { transform: translateX(-83.333%); }
+  100% { transform: translateX(0); }
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Section titre */
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #e6b17e;
+  margin: 3rem 0 1rem;
+}
+
+.section-title:after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #e6b17e;
+  margin: 1rem auto;
+}
+
+.menu-subtitle {
+  text-align: center;
+  color: #bdd3f0;
+  margin-bottom: 2rem;
+}
+
+/* Grille menu */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.card {
+  background: #102436;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #2e4a6a;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #e6b17e;
+}
+
+.card-image {
+  height: 200px;
+  background: #1e3450;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 1.5rem;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.card-header h3 {
+  color: #e6b17e;
+  font-size: 1.3rem;
+}
+
+.price {
+  color: #e6b17e;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.price small {
+  font-size: 0.9rem;
+  color: #9aaec9;
+}
+
+.card-desc {
+  color: #bdd3f0;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.btn-wa {
+  background: #25D366;
+  color: white;
+  padding: 0.7rem;
+  border-radius: 40px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: 600;
+  transition: background 0.3s;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-wa:hover {
+  background: #20b859;
+}
+
+/* Contact */
+.contact-section {
+  background: #102436;
+  border-radius: 40px;
+  padding: 3rem;
+  margin: 4rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  border: 1px solid #2e4a6a;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-info h2 {
+  color: #e6b17e;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.contact-info p {
+  color: #bdd3f0;
+  margin-bottom: 2rem;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0;
+  color: #bdd3f0;
+}
+
+.contact-detail i {
+  color: #e6b17e;
+  font-size: 1.3rem;
+  width: 30px;
+}
+
+.contact-detail a {
+  color: #bdd3f0;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.contact-detail a:hover {
+  color: #e6b17e;
+}
+
+.map-placeholder {
+  flex: 1;
+  min-width: 300px;
+  background: #1e3450;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  border: 1px solid #2e4a6a;
+}
+
+.map-placeholder i {
+  font-size: 4rem;
+  color: #e6b17e;
+  margin-bottom: 1rem;
+}
+
+.map-placeholder p {
+  color: #e6b17e;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.map-placeholder small {
+  color: #9aaec9;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid #2e4a6a;
+  color: #9aaec9;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #e6b17e;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* WhatsApp flottant */
+.whatsapp-float {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: #25D366;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: white;
+  text-decoration: none;
+  z-index: 99;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.2s, background 0.2s;
+}
+
+.whatsapp-float:hover {
+  background: #20b859;
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  nav a {
+    margin: 0 0.5rem;
+  }
+  .slide-text h2 {
+    font-size: 2rem;
+  }
+  .slide-text p {
+    font-size: 1rem;
+  }
+  .slide-price {
+    font-size: 1.5rem;
+  }
+}

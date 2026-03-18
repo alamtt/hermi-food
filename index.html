@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hermi Food - Saveurs du Bénin</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Notre CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <i class="fas fa-utensils"></i>
+    <span>Hermi Food</span>
+  </div>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="https://wa.me/2290157334876" class="whatsapp-header">
+    <i class="fab fa-whatsapp"></i> 0157334876
+  </a>
+</header>
+
+<div class="warning">
+  <i class="fas fa-exclamation-triangle"></i>
+  COMMANDE IMPAYÉE ENTRAÎNE DES CAUTIONS - VOUS DEVEZ ASSUMER VOS RESPONSABILITÉS
+  <i class="fas fa-exclamation-triangle"></i>
+</div>
+
+<!-- Carrousel -->
+<div id="accueil" class="carousel">
+  <div class="carousel-track">
+    <!-- Slide 1 - Riz pilaf -->
+    <div class="carousel-slide">
+      <img src="img/1.jpeg" alt="Riz pilaf">
+      <div class="carousel-overlay">
+        <div class="slide-text">
+          <h2>Riz Pilaf</h2>
+          <p>Riz parfumé aux épices douces</p>
+          <div class="slide-price">2500 FCFA</div>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 2 - Roulé au saucisses -->
+    <div class="carousel-slide">
+      <img src="img/2.jpeg" alt="Roulé au saucisses">
+      <div class="carousel-overlay">
+        <div class="slide-text">
+          <h2>Roulé au saucisses</h2>
+          <p>Pâte feuilletée croustillante</p>
+          <div class="slide-price">700 FCFA</div>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 3 - Salade composée -->
+    <div class="carousel-slide">
+      <img src="img/7.jpeg" alt="Salade composée">
+      <div class="carousel-overlay">
+        <div class="slide-text">
+          <h2>Salade Composée</h2>
+          <p>Légumes frais, thon ou poulet</p>
+          <div class="slide-price">2500 FCFA</div>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 4 - Monyo Akassa -->
+    <div class="carousel-slide">
+      <img src="img/13.jpeg" alt="Monyo Akassa + Tilapia">
+      <div class="carousel-overlay">
+        <div class="slide-text">
+          <h2>Monyo Akassa + Tilapia</h2>
+          <p>Spécialité traditionnelle</p>
+          <div class="slide-price">3500 FCFA</div>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 5 - Gâteaux en pots -->
+    <div class="carousel-slide">
+      <img src="img/5.jpeg" alt="Gâteaux en pots">
+      <div class="carousel-overlay">
+        <div class="slide-text">
+          <h2>Gâteaux en pots</h2>
+          <p>Délicieux desserts en pot</p>
+          <div class="slide-price">2000 FCFA</div>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 6 - Hermi Food -->
+    <div class="carousel-slide">
+      <img src="img/hermi.jpeg" alt="Hermi Food">
+      <div class="carousel-overlay">
+        <div class="slide-text">
+          <h2>Hermi Food</h2>
+          <p>VENEZ DÉCOUVRIR DE NOUVELLES SAVEURS !</p>
+          <p><i class="far fa-clock"></i> Tous les jours 11h30 - 22h30</p>
+          <p><i class="fab fa-whatsapp"></i> 0157334876</p>
+          <p><i class="fas fa-map-marker-alt"></i> Akpakpa</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="carousel-dots">
+    <span class="dot active" data-index="0"></span>
+    <span class="dot" data-index="1"></span>
+    <span class="dot" data-index="2"></span>
+    <span class="dot" data-index="3"></span>
+    <span class="dot" data-index="4"></span>
+    <span class="dot" data-index="5"></span>
+  </div>
+</div>
+
+<main class="container">
+  <!-- Menu -->
+  <section id="menu">
+    <h2 class="section-title">Notre carte</h2>
+    <p class="menu-subtitle">Tous nos prix sont en FCFA</p>
+    <div class="menu-grid" id="menu-grid"></div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <div class="contact-info">
+      <h2>Hermi Food – Akpakpa</h2>
+      <p>Venez découvrir de nouvelles saveurs au cœur d'Akpakpa ! Cuisine authentique préparée avec des ingrédients frais.</p>
+      <div class="contact-detail">
+        <i class="fas fa-phone-alt"></i>
+        <a href="tel:+2290157334876">0157334876</a>
+      </div>
+      <div class="contact-detail">
+        <i class="fab fa-whatsapp"></i>
+        <a href="https://wa.me/2290157334876">0157334876 (WhatsApp)</a>
+      </div>
+      <div class="contact-detail">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Akpakpa, Cotonou, Bénin</span>
+      </div>
+      <div class="contact-detail">
+        <i class="far fa-clock"></i>
+        <span>Tous les jours • 11h30 – 22h30</span>
+      </div>
+    </div>
+    <div class="map-placeholder">
+      <i class="fas fa-map-marked-alt"></i>
+      <p>Akpakpa</p>
+      <small>Cotonou, Bénin</small>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-logo">
+    <i class="fas fa-utensils"></i>
+    <span>Hermi Food</span>
+  </div>
+  <p>© 2025 – Tous droits réservés. Akpakpa – 0157334876</p>
+</footer>
+
+<a href="https://wa.me/2290157334876" class="whatsapp-float" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
